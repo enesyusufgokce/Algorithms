@@ -1,0 +1,41 @@
+# TARA: Transport Assessment & Road Appraisal
+# Dependencies (version numbers removed for maximum python compatibility)
+
+# Web UI (Dash)
+dash
+dash-bootstrap-components
+dash-leaflet
+dash-extensions
+
+# AI Agent (Gemini Vision)
+google-generativeai
+
+# Data & Analysis
+numpy
+pandas
+scipy
+
+# Geospatial
+geopy
+rasterio
+
+# Charts
+plotly
+matplotlib
+kaleido
+
+# HTTP & APIs
+requests
+httpx
+
+# Video processing
+opencv-python-headless
+
+# Report generation
+fpdf2
+python-docx
+
+# Utilities
+python-dotenv
+Pillow
+psycopg[binary]
